@@ -2,7 +2,7 @@
 
 **Ursprünglicher Autor:** Marc Wernecke
 
-Mit diese Plugin können mehrere Kanallisten ([[channels.conf]]) verwaltet und bei laufendem vdr umgeschaltet werden.
+Mit diese Plugin können mehrere Kanallisten (channels.conf) verwaltet und bei laufendem vdr umgeschaltet werden.
 
 # Bilder
 
